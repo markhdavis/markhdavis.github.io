@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+REV:2026-02-27T04:33:41Z
+N;CHARSET=utf-8:Davis;Mark H;;;
+FN;CHARSET=utf-8:Mark H Davis
+ORG;CHARSET=utf-8:
+TITLE;CHARSET=utf-8:
+ROLE;CHARSET=utf-8:
+EMAIL;INTERNET:hello@markhdavis.com
+TEL;TYPE=WORK, voice:
+TEL;TYPE=HOME, voice:
+TEL;TYPE=CELL, voice:+1 (908) 917-7974
+TEL;TYPE=WORK,fax:
+TEL;TYPE=HOME,fax:
+ADR;WORK;POSTAL;CHARSET=utf-8:;;;Austin;TX;;
+URL:www.markhdavis.com
+NOTE;CHARSET=utf-8:WhatsApp https://wa.me/19089177974\n\nhttps://twitter.co
+ m/markhdavis\n\nhttps://www.instagram.com/markhdavis
+END:VCARD

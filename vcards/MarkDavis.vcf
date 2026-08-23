@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:3.0
+REV:2026-02-27T04:32:03Z
+N;CHARSET=utf-8:Davis;Mark;;;
+FN;CHARSET=utf-8:Mark Davis
+ORG;CHARSET=utf-8:Digital On Call
+TITLE;CHARSET=utf-8:Digital Marketing Consultant
+ROLE;CHARSET=utf-8:
+EMAIL;INTERNET:mark@digitaloncall.com
+TEL;TYPE=WORK, voice:
+TEL;TYPE=HOME, voice:
+TEL;TYPE=CELL, voice:+1 (646) 389-8812
+TEL;TYPE=WORK,fax:
+TEL;TYPE=HOME,fax:
+ADR;WORK;POSTAL;CHARSET=utf-8:;;;Austin;TX;;
+URL:www.digitaloncall.com
+NOTE;CHARSET=utf-8:WhatsApp https://wa.me/16463898812\n\nhttps://www.linked
+ in.com/in/markhdavis/ \n\nhttps://twitter.com/markhdavis\n\nhttps://www.ins
+ tagram.com/markhdavis
+END:VCARD
